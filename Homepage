@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mid-2000s Manga & Tech Store</title>
+<style>
+  /* Reset */
+  body, h1, h2, ul, li, a {
+    margin: 0; padding: 0; list-style: none; text-decoration: none; color: #eee;
+  }
+  body {
+    background: #111;
+    font-family: 'Courier New', Courier, monospace;
+    color: #eee;
+    padding: 20px;
+  }
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #f44336;
+    text-shadow: 0 0 5px #f44336;
+  }
+  .store {
+    max-width: 800px;
+    margin: auto;
+    border: 3px solid #f44336;
+    padding: 15px;
+    background: #222;
+    box-shadow: 0 0 15px #f44336;
+  }
+  .item {
+    border-bottom: 1px dotted #f44336;
+    padding: 12px 0;
+  }
+  .item:last-child {
+    border-bottom: none;
+  }
+  .item-name {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #ff7961;
+  }
+  .price {
+    color: #ffcdd2;
+    font-weight: bold;
+  }
+  .seller {
+    font-size: 0.9em;
+    color: #bbb;
+  }
+  .special-price {
+    color: #ffeb3b;
+    font-weight: bold;
+  }
+  .hidden-link {
+    /* Invisible but clickable link style */
+    color: transparent;
+    position: relative;
+  }
+  .hidden-link:hover {
+    color: #ffeb3b;
+    cursor: pointer;
+  }
+  .footer {
+    margin-top: 30px;
+    font-size: 0.8em;
+    color: #777;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="store">
+    <h1>Secondhand Manga & Tech Emporium</h1>
+    <div class="item">
+      <div class="item-name">Naruto Vol. 1 - Shonen Jump Edition</div>
+      <div class="price">$4.99</div>
+      <div class="seller">Seller: MangaMaster123</div>
+      <div class="desc">Gently used, first print.</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Old School Tech Bundle</div>
+      <div class="price">$39.99</div>
+      <div class="seller">Seller: RetroGeek</div>
+      <div class="desc">Vintage floppy disks, random cables, and floppy disk drives.</div>
+    </div>
+    <div class="item">
+      <div class="item-name">Dance Dance Revolution Arcade Machine</div>
+      <div class="price special-price">$9999.99</div>
+      <div class="seller">Seller: Anonymous</div>
+      <div class="desc">
+        A rare DDR arcade machine in perfect working condition.  
+        <span class="hidden-link" id="ddr-link">This item will be given for free if you can figure out who I am.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">© 2005 Secondhand Manga & Tech Emporium</div>
+
+<script>
+  document.getElementById('ddr-link').addEventListener('click', function() {
+    // Invisible link redirects to map page
+    window.location.href = 'map.html';
+  });
+</script>
+</body>
+</html>
